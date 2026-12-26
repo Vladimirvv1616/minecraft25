@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Minecraft 2.5</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="hud">
+ <div class="bar" id="hpB"><div class="lbl">Здоровье</div><div class="out"><div class="in"></div></div></div>
+ <div class="bar" id="fdB"><div class="lbl">Голод</div><div class="out"><div class="in"></div></div></div>
+ <div class="bar" id="thB"><div class="lbl">Жажда</div><div class="out"><div class="in"></div></div></div>
+</div>
+<div id="cross">+</div>
+<div id="hotbar"></div>
+<button id="saveBtn">Сохранить</button>
+<div id="netMsg" style="display:none"></div>
+<div id="panel"></div>
+<div id="cursorItem" style="display:none"><img><span class="cnt"></span></div>
+<div id="clickLock" style="display:none">Кликни, чтобы играть</div>
+<div id="redFlash"></div>
+<div id="overlay"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js"></script>
+<script src="js/config.js"></script>
+<script src="js/items.js"></script>
+<script src="js/sound.js"></script>
+<script src="js/textures.js"></script>
+<script src="js/scene.js"></script>
+<script src="js/world.js"></script>
+<script src="js/save.js"></script>
+<script src="js/player.js"></script>
+<script src="js/inventory.js"></script>
+<script src="js/drops.js"></script>
+<script src="js/mobs.js"></script>
+<script src="js/input.js"></script>
+<script src="js/main.js"></script>
+<script src="js/net.js"></script>
+</body>
+</html>
